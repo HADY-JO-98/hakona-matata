@@ -1,0 +1,83 @@
+*{
+    margin:0;
+}
+body{
+    background-color:rgb(255, 209, 154);
+    color: rgb(233, 183, 56);
+}
+.di1{
+    box-shadow: 0 12px 6px 0 rgba(0,0,0,0.50), 0 7px 20px 0 rgb(175, 56, 16);
+}
+.im1{
+    margin: 5px 400px 0px 0px;
+    background-color:burlywood;
+    border: 3px solid rgb(145, 62, 35);
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+}
+a{
+    color: rgb(0, 0, 0);
+    text-decoration: wavy;
+    font-size: 30px;
+}
+a:visited{
+    color:rgb(97, 46, 20);
+    text-decoration: wavy;
+    font-size: 25px;
+}
+a:hover{
+    color: rgb(54, 14, 3);
+    text-decoration: line-through;
+    font-size: 30px;
+}
+button{
+    background-color:burlywood;
+    border: 3px solid rgb(145, 62, 35);
+}
+button:hover{
+    background-color: khaki;
+}
+.div1,
+.div2,
+.div3,
+.div4{
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.50), 0 17px 50px 0 rgb(175, 56, 16);
+    display: inline-block;
+    border-radius: 50px;
+    width: 250px;
+    height: 250px;
+    border: 2px solid darkkhaki;
+    background-color: sandybrown;
+}
+.div0{
+    margin: 10px 10px 50px 10px;
+}
+.div1,
+.div2{
+    margin-bottom: 20px;
+}
+/* .div3,
+.div4{
+    
+} */
+.div1,
+.div3{
+    margin-left: 35px;
+}
+.div2,
+.div4{
+    margin-left: 35px;
+    margin-top: 20px;
+}
+img{
+    width: 150px;
+    margin-top: 15px;
+    margin-right: 50px;
+    border: 2.5px solid darkkhaki;
+    border-radius: 20px;
+}
+p{
+    color:green;
+    margin: 15px 10px 0px 0px;
+}

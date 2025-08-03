@@ -1,0 +1,90 @@
+*{
+    margin:0;
+}
+body{
+    background-color:rgb(255, 209, 154);
+    color: rgb(233, 183, 56);
+    text-shadow: 2px 2px 4px #000000;
+}
+.di1{
+    box-shadow: 0 12px 6px 0 rgba(0,0,0,0.50), 0 7px 20px 0 rgb(175, 56, 16);
+}
+.im1{
+    margin: 5px 400px 0px 0px;
+    background-color:burlywood;
+    border: 3px solid rgb(145, 62, 35);
+    height: 50px;
+    width: 50px;
+    border-radius: 50px;
+}
+a{
+    color: rgb(0, 0, 0);
+    text-decoration: wavy;
+    font-size: 30px;
+}
+a:visited{
+    color:rgb(97, 46, 20);
+    text-decoration: wavy;
+    font-size: 25px;
+}
+a:hover{
+    color: rgb(54, 14, 3);
+    text-decoration: line-through;
+    font-size: 30px;
+}
+button{
+    background-color:burlywood;
+    border: 3px solid rgb(145, 62, 35);
+    margin-right: 50px;
+}
+button:hover{
+    background-color: khaki;
+}
+fieldset{
+    background-color:burlywood;
+    width: 350px;
+    border-radius: 25px;
+    object-fit:scale-down;
+    margin-top: 100px;
+    margin-bottom: auto;
+    margin-right: auto;
+    margin-left: auto;
+    border: 7.5px ridge darkkhaki;
+}
+fieldset:hover{
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.50), 0 17px 50px 0 rgb(175, 56, 16);
+}
+input[type=text],
+input[type=email],
+input[type=password],
+input[type=tel],
+input[type=number]{
+    border-radius:94px;
+    border:5px ridge darkkhaki;
+    cursor: pointer;
+}
+input[type=text]:hover,
+input[type=email]:hover,
+input[type=password]:hover,
+input[type=tel]:hover{
+    background-color:sandybrown;
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.50), 0 17px 50px 0 rgb(175, 56, 16);
+}
+input[type=submit]{
+    font-size: 20px;
+    color: white;
+    border-radius: 94px;
+    border:5px ridge darkkhaki;
+    border:hidden;
+    background-color: burlywood;
+    margin-left: 135px;
+    cursor: pointer;
+}
+input[type=submit]:hover{
+    font-size: 15px;
+    color: black;
+    border-radius: 94px;
+    border:5px ridge darkkhaki;
+    background-color:sandybrown;
+    box-shadow: 0 12px 16px 0 rgba(0,0,0,0.50), 0 17px 50px 0 rgb(175, 56, 16);
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hakona Matata Hostel</title>
+    <link rel="stylesheet" href="../static/REGister.css">
+    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
+</head>
+<body>
+    <div>
+        <div class="di1">
+            <img src="../static/logo.jpg" alt="Logo" class="im1">
+            <button>
+                <a href="/Hakona_Matata_Hostel/login" class="a2"><i><b>Log In</b></i></a>
+            </button>
+            <button>
+                <a href="/Hakona_Matata_Hostel/welcome" class="a0"><i><b>Back</b></i></a>
+            </button>
+        </div>
+        <form action="/Hakona_Matata_Hostel/home" method="POST">
+            <fieldset>
+                <div class="dv">
+                    <label for="user_name">
+                        <i><b>User Name</b></i><br>
+                    </label>
+                    <input type="text" name="user_name" id="user_name" /><br><br>
+                    <label for="EMAIL">
+                        <i><b>E-Mail</b></i><br>
+                    </label>
+                    <input type="email" name="email" id="E_MAIL" class="email"/><br><br>
+                    <label for="PASSWORD" >
+                        <i><b>Password</b></i><br>
+                    </label>
+                    <input type="password" name="password" id="PASSWORD" class="password" pattern="[0-9-a-z]{8}"/><br><br>
+                    <label for="CO-PASS">
+                        <i><b>Confirm Password</b></i><br>
+                    </label>
+                    <input type="password" name="confirm_password" id="CO_PASS" class="co-pass" pattern="[0-9-a-z]{8}"/><br><br>
+                    <label for="TELE">
+                        <i><b>Phone Numder</b></i><br>
+                    </label>
+                    <input type="tel" name="phone" id="TELE" class="tele" pattern="[0-9]{4}[0-9]{3}[0-9]{4}"/><br><br>
+                    <label for="Tele">
+                        <i><b>ID Number</b></i><br>
+                    </label>
+                    <input type="number" name="id_number" id="ID_NUM" class="tele" pattern="[0-9]{14}"/><br><br>
+                    <input type="submit" value="submit" id="button"/>
+                </div>
+            </fieldset>
+        </form>
+    </div>
+</body>
+</html>

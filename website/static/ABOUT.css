@@ -1,0 +1,48 @@
+body{
+    background-color:rgb(0, 0, 0);
+    color:bisque;
+    text-shadow: 2px 2px 4px #000000;
+}
+div{
+    font-style: oblique;
+    font-family: 'Times New Roman', Times, serif;
+    position: center;
+    scroll-snap-type: mandatory;
+    scroll-snap-stop: none;
+    max-height: 500px;
+    display: block;
+    margin: 30px;
+    margin-top: 50px;
+}
+.p1{
+    font-size: 50px;
+}
+.p2,
+.p7,
+.p9,
+.p16{
+    font-size: 40px;
+}
+.p10,
+.p12{
+    font-size: 30px;
+}
+.p3,
+.p4,
+.p5,
+.p6,
+.p8,
+.p11,
+.p13,
+.p14,
+.p15,
+.p17,
+.p18,
+.p19,
+.p20,
+.p21,
+.p22,
+.p23,
+.p24{
+    font-size: 25px;
+}

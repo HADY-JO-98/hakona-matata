@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hakona Matata Hostel</title>
+        <link rel="stylesheet" href="../static/LOOgin.css">
+        <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
+    </head>
+    <body>
+        <div class="di1">
+            <img src="../static/logo.jpg" alt="Logo" class="im1">
+            <button>
+                <a href="/Hakona_Matata_Hostel/register" class="a2"><b><i>Register</b></i></a>
+            </button>
+            <button>
+                <a href="/Hakona_Matata_Hostel/welcome" class="a0"><i><b>Back</b></i></a>
+            </button>
+        </div>
+        <form action="/Hakona_Matata_Hostel/home" method="POST">
+            <fieldset>
+                <label for="EMAIL">
+                    <i><b>E-Mail</b></i><br>
+                </label>
+                <input type="email" name="email" id="EMAIL" class="email"/><br><br>
+                <label for="PASSWORD" >
+                    <i><b>Password</b></i><br>
+                </label>
+                <input type="password" name="password" id="PASSWORD" class="password"/><br><br>
+                <input type="submit" value="submit" id="button" />
+            </fieldset>
+        </form>
+    </body>
+</html>
